@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Verano Orgánico - Sandalias artesanales hechas a mano con materiales naturales">
+    <title>Verano Orgánico | Sandalias Artesanales</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Sticky -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>Verano Orgánico</h1>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#coleccion" class="nav-link">Colección</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-icons">
+                <button class="icon-btn" aria-label="Buscar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Mi cuenta">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" aria-label="Carrito">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h2 class="hero-title">Camina con Naturaleza</h2>
+            <p class="hero-subtitle">Sandalias artesanales hechas a mano con materiales orgánicos</p>
+            <a href="#coleccion" class="btn btn-primary">Descubre la Colección</a>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <!-- Placeholder for hero image -->
+                <p>Imagen lifestyle: pies con sandalias en arena/pasto</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <path d="M16 8h5l3 3v5h-8V8z"></path>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="trust-title">Envío Gratuito</h3>
+                    <p class="trust-text">En compras superiores a $50</p>
+                </div>
+
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="trust-title">Devoluciones Fáciles</h3>
+                    <p class="trust-text">30 días para cambios y devoluciones</p>
+                </div>
+
+                <div class="trust-item">
+                    <div class="trust-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="trust-title">Hecho a Mano</h3>
+                    <p class="trust-text">Cada par es único y artesanal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="products-section" id="coleccion">
+        <div class="container">
+            <h2 class="section-title">Nuestra Colección</h2>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <div class="product-image product-image-1">
+                            <span class="product-badge">Nuevo</span>
+                        </div>
+                        <div class="product-image-hover product-image-1-hover"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Atenas</h3>
+                        <p class="product-price">$89.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <div class="product-image product-image-2"></div>
+                        <div class="product-image-hover product-image-2-hover"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Santorini</h3>
+                        <p class="product-price">$95.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <div class="product-image product-image-3">
+                            <span class="product-badge">Nuevo</span>
+                        </div>
+                        <div class="product-image-hover product-image-3-hover"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mykonos</h3>
+                        <p class="product-price">$79.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <div class="product-image product-image-4"></div>
+                        <div class="product-image-hover product-image-4-hover"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Rhodes</h3>
+                        <p class="product-price">$85.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <div class="product-image product-image-5"></div>
+                        <div class="product-image-hover product-image-5-hover"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Creta</h3>
+                        <p class="product-price">$92.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <div class="product-image product-image-6"></div>
+                        <div class="product-image-hover product-image-6-hover"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Delos</h3>
+                        <p class="product-price">$88.00</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="nosotros">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Nuestra Historia</h2>
+                    <p>En Verano Orgánico creemos en la belleza de lo natural y lo hecho a mano. Cada par de sandalias es elaborado cuidadosamente con materiales orgánicos de primera calidad.</p>
+                    <p>Nuestro compromiso es crear calzado cómodo, elegante y sostenible que te acompañe en cada paso de tu verano.</p>
+                </div>
+                <div class="about-image">
+                    <div class="about-placeholder">
+                        <!-- Placeholder for about image -->
+                        <p>Imagen: Artesano trabajando las sandalias</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">Verano Orgánico</h4>
+                    <p class="footer-text">Sandalias artesanales hechas con amor y dedicación</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Enlaces</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#coleccion">Colección</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#privacidad">Política de Privacidad</a></li>
+                        <li><a href="#terminos">Términos y Condiciones</a></li>
+                        <li><a href="#envios">Envíos y Devoluciones</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Recibe nuestras novedades</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" class="newsletter-input" required>
+                        <button type="submit" class="btn btn-secondary">Suscribirse</button>
+                    </form>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M8.5 14.5c.5 2 1.5 3.5 3 3.5 1 0 1.5-1 1.5-2 0-1.5-1-4-1-5.5 0-1.5 1-2.5 2-2.5s2 1 2 3c0 2.5-1.5 4-3.5 4"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Verano Orgánico. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/TUNUMERO?text=Hola,%20estoy%20viendo%20el%20modelo%20Atenas%20y%20tengo%20una%20duda"
+       target="_blank"
+       class="whatsapp-btn"
+       aria-label="Chat en WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

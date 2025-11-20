@@ -1,0 +1,780 @@
+/* ===================================
+   VERANO ORGÁNICO - BOUTIQUE DE SANDALIAS
+   Paleta: Semi-minimalista, cálido y natural
+   =================================== */
+
+/* ===================================
+   1. CSS VARIABLES - COLOR PALETTE
+   =================================== */
+:root {
+    /* Paleta "Verano Orgánico" */
+    --vainilla-suave: #F9F7F2;      /* Base 60% - Fondo general */
+    --verde-salvia: #AAB396;         /* Marca 30% - Botones, iconos */
+    --beige-arena: #EBE5D9;          /* Soporte - Fondos secundarios */
+    --bosque-profundo: #4A5043;      /* Texto 10% - Todos los textos */
+
+    /* Colores auxiliares */
+    --blanco: #FFFFFF;
+
+    /* Tipografía */
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Lato', sans-serif;
+
+    /* Espaciado */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 3rem;
+    --spacing-xl: 4rem;
+
+    /* Bordes */
+    --border-radius: 2px;
+    --border-radius-md: 4px;
+
+    /* Sombras */
+    --shadow-sm: 0 2px 8px rgba(74, 80, 67, 0.1);
+    --shadow-md: 0 4px 12px rgba(74, 80, 67, 0.15);
+    --shadow-lg: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+    /* Transiciones */
+    --transition: all 0.3s ease;
+}
+
+/* ===================================
+   2. RESET Y BASE
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px; /* Base mínimo para móvil */
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--vainilla-suave);
+    color: var(--bosque-profundo);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+/* ===================================
+   3. TIPOGRAFÍA
+   =================================== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    color: var(--bosque-profundo);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+h2 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+h3 {
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+p {
+    font-family: var(--font-sans);
+    color: var(--bosque-profundo);
+    margin-bottom: var(--spacing-sm);
+}
+
+/* ===================================
+   4. UTILIDADES
+   =================================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    font-size: clamp(2rem, 4vw, 2.5rem);
+}
+
+/* ===================================
+   5. BOTONES (CTA)
+   =================================== */
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    min-height: 44px; /* Mobile touch friendly */
+    font-family: var(--font-sans);
+    font-weight: 400;
+    text-align: center;
+    border-radius: var(--border-radius-md);
+    transition: var(--transition);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-primary {
+    background-color: var(--verde-salvia);
+    color: var(--blanco);
+}
+
+.btn-primary:hover {
+    background-color: #98a184;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+    background-color: var(--bosque-profundo);
+    color: var(--blanco);
+}
+
+.btn-secondary:hover {
+    background-color: #3a3f35;
+}
+
+/* ===================================
+   6. HEADER (STICKY)
+   =================================== */
+.header {
+    position: sticky;
+    top: 0;
+    background-color: var(--vainilla-suave);
+    border-bottom: 1px solid var(--beige-arena);
+    z-index: 100;
+    padding: var(--spacing-sm) 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+    color: var(--bosque-profundo);
+    font-weight: 600;
+}
+
+.nav-list {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.nav-link {
+    color: var(--bosque-profundo);
+    font-size: 1rem;
+    font-weight: 400;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--verde-salvia);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.header-icons {
+    display: flex;
+    gap: var(--spacing-sm);
+    align-items: center;
+}
+
+.icon-btn {
+    color: var(--verde-salvia);
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.icon-btn:hover {
+    transform: scale(1.1);
+}
+
+.cart-count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: var(--bosque-profundo);
+    color: var(--blanco);
+    font-size: 0.7rem;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px;
+}
+
+.mobile-menu-btn span {
+    width: 24px;
+    height: 2px;
+    background-color: var(--bosque-profundo);
+    transition: var(--transition);
+}
+
+/* ===================================
+   7. HERO SECTION
+   =================================== */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+    align-items: center;
+    min-height: 80vh;
+    padding: var(--spacing-xl) var(--spacing-md);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.1;
+}
+
+.hero-subtitle {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    margin-bottom: var(--spacing-md);
+    color: var(--bosque-profundo);
+    opacity: 0.9;
+}
+
+.hero-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+}
+
+.hero-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--beige-arena) 0%, var(--verde-salvia) 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-md);
+    text-align: center;
+    color: var(--bosque-profundo);
+    font-style: italic;
+    opacity: 0.7;
+}
+
+/* ===================================
+   8. TRUST SECTION (INFO)
+   =================================== */
+.trust-section {
+    background-color: var(--beige-arena);
+    padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+    text-align: center;
+}
+
+.trust-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.trust-icon {
+    color: var(--verde-salvia);
+    margin-bottom: var(--spacing-xs);
+}
+
+.trust-title {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-xs);
+}
+
+.trust-text {
+    font-size: 0.95rem;
+    opacity: 0.8;
+    margin: 0;
+}
+
+/* ===================================
+   9. PRODUCTS SECTION
+   =================================== */
+.products-section {
+    padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+.product-card {
+    background-color: var(--vainilla-suave);
+    transition: var(--transition);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 120%; /* Aspect ratio 5:6 */
+    overflow: hidden;
+    margin-bottom: var(--spacing-sm);
+    background-color: var(--beige-arena);
+    border-radius: var(--border-radius);
+}
+
+.product-image,
+.product-image-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--beige-arena) 0%, #d4cec0 100%);
+}
+
+.product-image-hover {
+    opacity: 0;
+    background: linear-gradient(135deg, #d4cec0 0%, var(--verde-salvia) 100%);
+}
+
+.product-card:hover .product-image-hover {
+    opacity: 1;
+}
+
+.product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: var(--beige-arena);
+    color: var(--bosque-profundo);
+    padding: 4px 12px;
+    font-size: 0.75rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    z-index: 10;
+}
+
+.product-info {
+    text-align: center;
+    padding: 0 var(--spacing-sm);
+}
+
+.product-name {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-xs);
+}
+
+.product-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--bosque-profundo);
+}
+
+/* ===================================
+   10. ABOUT SECTION
+   =================================== */
+.about-section {
+    padding: var(--spacing-xl) var(--spacing-md);
+    background-color: var(--vainilla-suave);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+    align-items: center;
+}
+
+.about-text {
+    padding-right: var(--spacing-md);
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: var(--spacing-md);
+}
+
+.about-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+}
+
+.about-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--verde-salvia) 0%, var(--bosque-profundo) 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-md);
+    text-align: center;
+    color: var(--vainilla-suave);
+    font-style: italic;
+}
+
+/* ===================================
+   11. FOOTER
+   =================================== */
+.footer {
+    background-color: var(--verde-salvia);
+    color: var(--vainilla-suave);
+    padding: var(--spacing-xl) var(--spacing-md) var(--spacing-md);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.footer-title {
+    color: var(--vainilla-suave);
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.1rem;
+}
+
+.footer-text {
+    color: var(--vainilla-suave);
+    opacity: 0.9;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.footer-links a {
+    color: var(--vainilla-suave);
+    opacity: 0.9;
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+    transform: translateX(4px);
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+}
+
+.newsletter-input {
+    padding: 12px 16px;
+    border: none;
+    border-radius: var(--border-radius-md);
+    background-color: var(--beige-arena);
+    color: var(--bosque-profundo);
+    font-family: var(--font-sans);
+    font-size: 16px;
+}
+
+.newsletter-input::placeholder {
+    color: var(--bosque-profundo);
+    opacity: 0.6;
+}
+
+.newsletter-input:focus {
+    outline: 2px solid var(--bosque-profundo);
+}
+
+.social-links {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-md);
+}
+
+.social-links a {
+    color: var(--vainilla-suave);
+    opacity: 0.9;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(249, 247, 242, 0.2);
+}
+
+.footer-bottom p {
+    color: var(--vainilla-suave);
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+/* ===================================
+   12. WHATSAPP FLOATING BUTTON
+   =================================== */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background-color: var(--verde-salvia);
+    color: var(--blanco);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-lg);
+    z-index: 1000;
+    transition: var(--transition);
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.whatsapp-btn:active {
+    transform: scale(0.95);
+}
+
+/* ===================================
+   13. RESPONSIVE - MOBILE FIRST
+   =================================== */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+    /* Header */
+    .nav {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    /* Hero */
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: var(--spacing-md);
+    }
+
+    .hero-content {
+        text-align: center;
+        order: 2;
+    }
+
+    .hero-image {
+        order: 1;
+        min-height: 300px;
+    }
+
+    /* About */
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-text {
+        padding-right: 0;
+    }
+
+    /* Products */
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: var(--spacing-md);
+    }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+
+    /* WhatsApp */
+    .whatsapp-btn {
+        width: 56px;
+        height: 56px;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .whatsapp-btn svg {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    :root {
+        --spacing-md: 1.5rem;
+        --spacing-lg: 2rem;
+        --spacing-xl: 2.5rem;
+    }
+
+    .header-container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+
+    .hero {
+        padding: var(--spacing-sm);
+    }
+}
+
+/* Pantallas grandes */
+@media (min-width: 1400px) {
+    .container,
+    .header-container {
+        max-width: 1400px;
+    }
+}
+
+/* ===================================
+   14. ANIMACIONES Y TRANSICIONES
+   =================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.product-card,
+.trust-item {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* ===================================
+   15. ACCESIBILIDAD
+   =================================== */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* Focus states */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--verde-salvia);
+    outline-offset: 2px;
+}
+
+/* ===================================
+   16. UTILIDADES ADICIONALES
+   =================================== */
+.text-center {
+    text-align: center;
+}
+
+.mt-1 { margin-top: var(--spacing-sm); }
+.mt-2 { margin-top: var(--spacing-md); }
+.mt-3 { margin-top: var(--spacing-lg); }
+
+.mb-1 { margin-bottom: var(--spacing-sm); }
+.mb-2 { margin-bottom: var(--spacing-md); }
+.mb-3 { margin-bottom: var(--spacing-lg); }
